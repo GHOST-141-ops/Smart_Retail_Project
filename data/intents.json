@@ -1,0 +1,104 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "is anyone there"],
+      "responses": ["Hello! Welcome to Smart Retail support. How can I help you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "thank you bye", "talk later"],
+      "responses": ["Thanks for visiting Smart Retail. Have a great day!"]
+    },
+    {
+      "tag": "store_hours",
+      "patterns": ["what time do you open", "when do you close", "store hours", "are you open today", "what are your opening hours"],
+      "responses": ["Our store hours are 9:00 AM to 9:00 PM, Monday through Saturday. We are closed on Sundays."]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["how do i return an item", "return policy", "can i get a refund", "i want to return this", "can i send my purchase back"],
+      "responses": ["You can return unworn items with the receipt within 30 days of purchase."]
+    },
+    {
+      "tag": "exchange_item",
+      "patterns": ["i want to exchange this", "can i exchange an item", "need a different size", "how does an exchange work", "replace my purchase"],
+      "responses": ["You can exchange an unworn item with the receipt within 30 days, subject to stock availability."]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["where is my order", "track my package", "order status", "has my order shipped", "when will my order arrive"],
+      "responses": ["To track your order, please enter your 10-digit order ID or log into your customer dashboard."]
+    },
+    {
+      "tag": "shipping_time",
+      "patterns": ["how long is shipping", "delivery time", "shipping duration", "when will delivery happen", "standard shipping days"],
+      "responses": ["Standard delivery usually takes 3 to 5 business days after your order is processed."]
+    },
+    {
+      "tag": "shipping_cost",
+      "patterns": ["how much is shipping", "delivery fee", "shipping charges", "is delivery free", "what does postage cost"],
+      "responses": ["Shipping charges are shown at checkout and may vary by delivery location and order value."]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": ["cancel my order", "i want to cancel", "stop my purchase", "can i cancel before shipping", "remove an order"],
+      "responses": ["Contact support as soon as possible with your order ID. We can cancel orders that have not yet been dispatched."]
+    },
+    {
+      "tag": "change_address",
+      "patterns": ["change delivery address", "wrong shipping address", "update my address", "send order somewhere else", "edit address on order"],
+      "responses": ["Please contact support with your order ID immediately. We can update the address before dispatch."]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["how can i pay", "payment methods", "do you take cards", "can i use upi", "is cash on delivery available"],
+      "responses": ["We accept major cards, UPI, and other payment options displayed securely at checkout."]
+    },
+    {
+      "tag": "payment_problem",
+      "patterns": ["payment failed", "card was declined", "charged twice", "payment issue", "my transaction did not work"],
+      "responses": ["Please do not place a duplicate order. Check with your bank, then contact support with your order ID if the issue continues."]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": ["is this product in stock", "when will it be back", "product availability", "do you have this item", "is my size available"],
+      "responses": ["Product availability is shown on the product page. You can check again later for restocks."]
+    },
+    {
+      "tag": "size_guide",
+      "patterns": ["what size should i buy", "size chart", "help with sizing", "does this run small", "find my clothing size"],
+      "responses": ["Please use the size guide on the product page and compare its measurements with an item you already own."]
+    },
+    {
+      "tag": "discount_code",
+      "patterns": ["promo code", "discount code", "coupon is not working", "how do i use a voucher", "apply a discount"],
+      "responses": ["Enter your valid promotional code at checkout. Only one eligible offer can usually be applied per order."]
+    },
+    {
+      "tag": "loyalty_program",
+      "patterns": ["loyalty points", "rewards program", "earn points", "member benefits", "how do i join rewards"],
+      "responses": ["Our loyalty program lets eligible customers earn points on purchases. Ask support for current enrollment details."]
+    },
+    {
+      "tag": "store_location",
+      "patterns": ["where is your store", "store location", "nearest branch", "how do i get to the shop", "physical store address"],
+      "responses": ["Please check our store locator or contact support for the nearest branch and directions."]
+    },
+    {
+      "tag": "damaged_item",
+      "patterns": ["my item arrived damaged", "received a defective product", "broken purchase", "item is faulty", "damaged delivery"],
+      "responses": ["I’m sorry about that. Please keep the item and packaging, then contact support with photos and your order ID."]
+    },
+    {
+      "tag": "product_care",
+      "patterns": ["how do i wash this", "product care", "washing instructions", "can this go in a dryer", "how should i maintain it"],
+      "responses": ["Please follow the care label attached to the item. Product-specific care details are also listed on its page."]
+    },
+    {
+      "tag": "contact_support",
+      "patterns": ["contact support", "speak to a person", "customer service number", "need more help", "talk to an agent"],
+      "responses": ["You can reach our support team at support@smartretail.com."]
+    }
+  ]
+}

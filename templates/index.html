@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Retail Intelligence</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='styles.css') }}">
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">AI-POWERED SMART RETAIL</p>
+      <h1>Customer Intelligence Dashboard</h1>
+      <p>Sentiment, support, product classification, and returning-customer recognition in one demo.</p>
+      <a class="docs-link" href="/docs" target="_blank" rel="noopener">Open API documentation ↗</a>
+      <label class="api-key" for="api-key">API key <span>(only if server security is enabled)</span>
+        <input id="api-key" type="password" autocomplete="off" placeholder="Optional X-API-Key">
+      </label>
+    </header>
+
+    <main>
+      <section class="stats" aria-label="Live activity statistics">
+        <article><span id="visits">0</span><small>Store visits</small></article>
+        <article><span id="recognized">0</span><small>Recognized visits</small></article>
+        <article><span id="positive-rate">0%</span><small>Positive feedback</small></article>
+        <article><span id="chats">0</span><small>Chat messages</small></article>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Retail Support Chatbot</h2>
+          <p>Uses exact FAQ rules, then a trained intent-classification fallback.</p>
+          <form id="chat-form">
+            <label for="chat-message">Your question</label>
+            <textarea id="chat-message" required placeholder="Example: Can I change my delivery address?"></textarea>
+            <button>Send message</button>
+          </form>
+          <output id="chat-result" class="result" aria-live="polite"></output>
+        </article>
+
+        <article class="panel">
+          <h2>Customer Feedback Sentiment</h2>
+          <p>Classifies a retail review as positive or negative.</p>
+          <form id="sentiment-form">
+            <label for="review-text">Customer review</label>
+            <textarea id="review-text" required placeholder="Example: The fabric is comfortable and the delivery was fast."></textarea>
+            <button>Analyze review</button>
+          </form>
+          <output id="sentiment-result" class="result" aria-live="polite"></output>
+        </article>
+
+        <article class="panel">
+          <h2>Product Classification</h2>
+          <p>Upload a product image to classify its Fashion-MNIST category.</p>
+          <form id="product-form">
+            <label for="product-file">Product image</label>
+            <input id="product-file" type="file" accept="image/*" required>
+            <button>Classify product</button>
+          </form>
+          <output id="product-result" class="result" aria-live="polite"></output>
+        </article>
+
+        <article class="panel">
+          <h2>Returning Customer Check</h2>
+          <p>Demo only: compares a face image with consenting LFW sample encodings.</p>
+          <form id="face-form">
+            <label for="face-file">Face image</label>
+            <input id="face-file" type="file" accept="image/*" required>
+            <button>Check customer</button>
+          </form>
+          <output id="face-result" class="result" aria-live="polite"></output>
+        </article>
+      </section>
+    </main>
+    <footer>Academic demonstration only. Do not use face recognition with real customers without explicit consent and a privacy review.</footer>
+    <script src="{{ url_for('static', path='app.js') }}"></script>
+  </body>
+</html>
